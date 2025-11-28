@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\productos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\productos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\ventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\ventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\ventasitems.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\ventasitems.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\generarventamenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\generarventamenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\productosmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\productosmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\productosmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\productosmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductosMenu.vb",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\ProductosMenu.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\ProductosMenu.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\ProductosMenu.vb",
+              "RelativeToolTip": "TPFinal-Herrera\\ProductosMenu.vb",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwDEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-27T23:15:56.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductosMenu.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\ProductosMenu.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\ProductosMenu.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\ProductosMenu.vb [Dise\u00F1o]",
+              "RelativeToolTip": "TPFinal-Herrera\\ProductosMenu.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-27T23:14:23.494Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GenerarVentaMenu.vb",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\GenerarVentaMenu.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\GenerarVentaMenu.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\GenerarVentaMenu.vb",
+              "RelativeToolTip": "TPFinal-Herrera\\GenerarVentaMenu.vb",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwGIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-26T18:36:04.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VentasItems.vb",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\VentasItems.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\VentasItems.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\VentasItems.vb",
+              "RelativeToolTip": "TPFinal-Herrera\\VentasItems.vb",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAYwEQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T22:54:30.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ventas.vb",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Ventas.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\Ventas.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Ventas.vb",
+              "RelativeToolTip": "TPFinal-Herrera\\Ventas.vb",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T02:04:00.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Productos.vb",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Productos.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\Productos.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Productos.vb",
+              "RelativeToolTip": "TPFinal-Herrera\\Productos.vb",
+              "ViewState": "AgIAABcBAAAAAAAAAAAiwDEBAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-10T23:25:34.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Clientes.vb",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Clientes.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\Clientes.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Clientes.vb",
+              "RelativeToolTip": "TPFinal-Herrera\\Clientes.vb",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAswDEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-27T20:58:06.29Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
